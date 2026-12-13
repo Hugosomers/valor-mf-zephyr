@@ -1,5 +1,6 @@
 export const mfConfig = {
   name: "list_remote",
+  filename: "remoteEntry.js",
   exposes: {
     "./List": "./src/exposed/List.tsx",
   },
