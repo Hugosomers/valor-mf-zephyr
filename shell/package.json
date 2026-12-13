@@ -30,6 +30,6 @@
     "zephyr-rspack-plugin": "^1.11.0"
   },
   "zephyr:dependencies": {
-    "list_remote": "list-remote@latest"
+    "list_remote": "list-remote@production"
   }
 }
